@@ -4,9 +4,7 @@
 
     ~~1.1 Add HEADER `x-typeform-token` only~~
     
-    1.2 Add dispatcher to reject request
-    
-    1.3 Check on DB the  `x-typeform-token` is good
+    ~~1.2 Verify `x-typeform-token` is good~~
 1. Add endpoint to wake up heroku for zapier webhook
 1. Add endpoint to import response from csv
 1. Add phpstan
