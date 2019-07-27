@@ -2,7 +2,7 @@
 
 1. Add security HEADER and check on payload and api
 
-    1.1 Add HEADER `x-typeform-token` only
+    ~~1.1 Add HEADER `x-typeform-token` only~~
     
     1.2 Add dispatcher to reject request
     
