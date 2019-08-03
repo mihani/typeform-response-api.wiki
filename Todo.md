@@ -13,6 +13,7 @@
 1. Add Behat test (maybe)
 1. ~~Add staging app on heroku and auto deploy to push/merge on develop~~
 1. Add travis CI
+1. Add Sentry
 
 ---------------------
 [Home](Home)
