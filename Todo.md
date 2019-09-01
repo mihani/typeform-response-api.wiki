@@ -14,6 +14,7 @@
 1. ~~Add staging app on heroku and auto deploy to push/merge on develop~~
 1. Add travis CI / Github action
 1. ~~Add Sentry~~
+1. Add new token to regroup reponse
 
 ---------------------
 [Home](Home)
