@@ -1,20 +1,29 @@
 # TODO
 
-1. ~~Add security HEADER and check on payload and api~~
+* Add Php Unit test
+* Add Unit test suite in CI
+* Add Behat test
+* Add Behat test suite in CI
+* Override correctly `api_platform.yaml` conf to remove swagger ui in prod
+* Fix bash history in docker
 
-    1.1 ~~Add HEADER `x-typeform-token` only~~
-    
-    1.2 ~~Verify `x-typeform-token` is good~~
-1. ~~Add endpoint to wake up heroku for zapier webhook (Not neccessary)~~
-1. ~~Add endpoint to import response from csv (Abandonned)~~
-1. ~~Add phpstan (Abandonned)~~
-1. ~~Add php-cs-fixer~~
-1. ~~Add makefile~~
-1. Add Behat test (maybe)
-1. ~~Add staging app on heroku and auto deploy to push/merge on develop~~
-1. Add travis CI / Github action
-1. ~~Add Sentry~~
-1. Add new token to regroup reponse
+# DONE
+
+* Add security HEADER and check on payload and api
+    * Add HEADER `x-typeform-token` only
+    * Verify `x-typeform-token`
+* Add php-cs-fixer
+* Add makefile
+* Add travis CI / Github action
+* Add staging app on heroku and auto deploy to push/merge on develop
+* Add Sentry
+* Add new token to regroup reponse
+
+# ABANDONNED
+
+* Add endpoint to wake up heroku for zapier webhook (Not neccessary)
+* Add endpoint to import response from csv
+* Add phpstan
 
 ---------------------
 [Home](Home)
