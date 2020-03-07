@@ -5,7 +5,7 @@
 * Add Behat test
 * Add Behat test suite in CI
 * Override correctly `api_platform.yaml` conf to remove swagger ui in prod
-* Fix bash history in docker
+* Add automatic deploy on master with git tag
 
 # DONE
 
@@ -18,6 +18,7 @@
 * Add staging app on heroku and auto deploy to push/merge on develop
 * Add Sentry
 * Add new token to regroup reponse
+* Fix bash history in docker
 
 # ABANDONNED
 
